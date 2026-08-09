@@ -72,20 +72,19 @@ nav ul li {
     margin: calc(1% / 6);
 }
 
-.table {
-    width: 100%;
-}
-
-.table thead {
+.right h2 {
+    text-align: center;
     font-size: 2em;
 }
 
-.table tbody{
-    text-align: center;
+.right {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
 }
 
-.right td img {
-    width: 100%;
+.right h2 {
+    flex: 1 0 100%;
 }
 
 footer {
